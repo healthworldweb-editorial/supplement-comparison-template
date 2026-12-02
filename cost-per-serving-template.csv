@@ -1,0 +1,9 @@
+item,option_a,option_b
+label_name,Example Product A (fictional),Example Product B (fictional)
+total_price_usd,30,36
+bottles_in_total,1,1
+capsules_per_bottle,60,60
+capsules_per_serving,2,1
+total_servings,=B4*B5/B6,=C4*C5/C6
+cost_per_serving_usd,=B3/B7,=C3/C7
+notes,Replace every value with your own label and final checkout total,Fictional example numbers only. Not real products.
